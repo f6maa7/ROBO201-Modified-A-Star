@@ -1,0 +1,11 @@
+Test,Test Name,Planner,Start,Goal,Status,Path Length (m),Minimum Clearance (m),Mean Clearance (m),Expanded Cells,Median Runtime (ms),Weighted Cost
+1,Long route through doorways,Standard A*,"(20, 20)","(50, 70)",Success,6.82843,0.1,0.16711,300,5.5397,15.85569
+1,Long route through doorways,Modified A*,"(20, 20)","(50, 70)",Success,8.11127,0.1,0.4437,1405,178.1485,10.83194
+2,Inside left room,Standard A*,"(20, 18)","(50, 18)",Success,3.0,0.1,0.36817,31,0.4026,4.68414
+2,Inside left room,Modified A*,"(20, 18)","(50, 18)",Success,3.16569,0.3,0.41992,360,33.71545,4.29348
+3,Upper to lower middle,Standard A*,"(10, 35)","(45, 45)",Success,4.32843,0.1,0.55447,351,5.94475,6.38624
+3,Upper to lower middle,Modified A*,"(10, 35)","(45, 45)",Success,4.32843,0.1,0.62341,593,55.02995,5.50591
+4,Upper right to lower right,Standard A*,"(20, 68)","(50, 65)",Success,5.16274,0.1,0.27625,372,4.86365,10.26284
+4,Upper right to lower right,Modified A*,"(20, 68)","(50, 65)",Success,5.6799,0.1,0.44284,793,74.8067,8.171
+5,Lower middle to upper right,Standard A*,"(40, 30)","(20, 68)",Success,5.03848,0.1,0.23753,287,3.53235,10.73779
+5,Lower middle to upper right,Modified A*,"(40, 30)","(20, 68)",Success,6.46274,0.1,0.42502,1121,130.5028,9.0865
